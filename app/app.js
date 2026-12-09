@@ -482,4 +482,12 @@ if (PREVIEW) {
     if (which !== "score") await shareCard();
     if (which !== "result") await shareScore();
   });
-} else load().catch((e) => { console.error(e); $("#go").textContent = "Couldn't load the model 😵"; });
+} else load().then(() => {
+  // ?t=<text>&to=<who> pre-fills the box and checks it right away (handy for sharing a link)
+  const q = new URLSearchParams(location.search);
+  if (q.get("t")) {
+    $("#msg").value = q.get("t");
+    if (q.get("to")) $("#to").value = q.get("to");
+    analyse();
+  }
+}).catch((e) => { console.error(e); $("#go").textContent = "Couldn't load the model 😵"; });
