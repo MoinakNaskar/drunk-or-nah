@@ -109,6 +109,15 @@ This started as a joke about 2 AM texts. It gets better with more people, and **
 - 🎙️ **Drunk voice notes**: the speech version
 - 🤦 **Break it**: [tell me](../../issues/new/choose) when it gets your text hilariously wrong
 
+### 🏆 Beat my model
+
+Train anything you like, with one rule: **no alcohol words** (run `model/src/evaluate.py` for the official numbers). Beat it, open a PR with your score, and your name goes here.
+
+| # | Who | Model | AUC texts (TFLN) | AUC r/drunk |
+|---|---|---|---|---|
+| 1 | [@MoinakNaskar](https://github.com/MoinakNaskar) | MiniLM-L6, 1.5 epochs on a MacBook | 0.922 | 0.924 |
+| 2 | *you?* | | | |
+
 See [CONTRIBUTING.md](CONTRIBUTING.md). Issues tagged `good first issue` are a 5-minute PR. ⭐ the repo if it roasted you well.
 
 ## Credits
