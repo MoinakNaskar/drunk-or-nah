@@ -99,6 +99,18 @@ model/   data building, training, evaluation, export
 assets/  story card samples
 ```
 
+## Come build with me 🤝
+
+This started as a joke about 2 AM texts. It gets better with more people, and **you don't need to know ML** to help:
+
+- 🔥 **Add a roast**: one line in `app/app.js`, and your joke goes live for everyone
+- 🌶️ **Teach it your slang**: Hinglish, Aussie, Gen Alpha, whatever you text in
+- 🇮🇳 **Hinglish drunk texts**: the dataset this model really needs. Got ideas on how to collect it ethically? Let's talk
+- 🎙️ **Drunk voice notes**: the speech version
+- 🤦 **Break it**: [tell me](../../issues/new/choose) when it gets your text hilariously wrong
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Issues tagged `good first issue` are a 5-minute PR. ⭐ the repo if it roasted you well.
+
 ## Credits
 
 - **DRUNKTEXT**: Anudeex Shetty, Aditya Joshi, Salil S. Kanhere. *In Vino Veritas and Vulnerabilities: Examining LLM Safety via Drunk Language Inducement.* INLG 2026. [arXiv:2601.22169](https://arxiv.org/abs/2601.22169), Apache-2.0.
