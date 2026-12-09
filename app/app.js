@@ -183,7 +183,7 @@ async function analyse({ quiet = false } = {}) {
   const thumb = thumbChaos(text);
   // regret risk: sad + clingy vibes, scaled by who it's going to (a rule, not the AI)
   const to = $("#to").value;
-  const who = /\bex\b|💔|former/i.test(to) ? 1 : /crush|bae|babe|boo|❤|😍|🥰/i.test(to) ? 0.8 : /boss|prof|teacher|mom|dad|mum|manager/i.test(to) ? 0.7 : 0.35;
+  const who = /\bex\b|💔|former/i.test(to) ? 1 : /crush|bae|babe|boo|❤|😍|🥰/i.test(to) ? 0.8 : /boss|prof|teacher|principal|dean|hod|sir|ma.am|mom|dad|mum|maa|papa|family|manager|investor|vc/i.test(to) ? 0.7 : 0.35;
   const vi = (k) => vibes[cfg.vibes.indexOf(k)] || 0;
   const regret = clamp((vi("sad") + vi("clingy") + 0.5 * vi("salty")) * who);
 
