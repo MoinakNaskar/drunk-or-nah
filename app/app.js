@@ -466,6 +466,16 @@ if (PREVIEW) {
   last = { text: t, total: 0.71, ai: 0.66, thumb: 0.58, snitch: 0, regret: 0.8, vibes: [0.71, 0.05, 0.62, 0.08, 0.1, 0.12, 0.03] };
   $("#roast").textContent = "my ex 💔 is going to screenshot this. You know that, right?";
   G = { you: 7, ai: 5 };
+  // ?preview=result&d={json} renders a card from a real result (text, total, roast, vibes, you, ai)
+  const d = new URLSearchParams(location.search).get("d");
+  if (d) {
+    const o = JSON.parse(d);
+    if (o.text) $("#msg").value = last.text = o.text;
+    if (o.total != null) last.total = o.total;
+    if (o.vibes) last.vibes = o.vibes;
+    if (o.roast) $("#roast").textContent = o.roast;
+    if (o.you != null) G = { you: o.you, ai: o.ai };
+  }
   const which = new URLSearchParams(location.search).get("preview");
   if (which) document.body.classList.add("preview-only");
   document.fonts.ready.then(async () => {
