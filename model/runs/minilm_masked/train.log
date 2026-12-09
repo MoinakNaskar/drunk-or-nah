@@ -1,0 +1,51 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 6504.95it/s]
+step 0/4916 loss 1.6977 2s
+step 100/4916 loss 1.2502 144s
+step 200/4916 loss 1.0976 306s
+step 300/4916 loss 0.9054 459s
+step 400/4916 loss 1.1926 525s
+step 500/4916 loss 0.8791 590s
+step 600/4916 loss 1.1355 654s
+step 700/4916 loss 0.8850 721s
+step 800/4916 loss 0.9628 802s
+step 900/4916 loss 1.0257 885s
+step 1000/4916 loss 0.7727 964s
+step 1100/4916 loss 0.8439 1046s
+step 1200/4916 loss 1.1417 1127s
+VAL {'auc_all': 0.9224, 'auc_tfln': 0.926, 'auc_reddit': 0.9225, 'vibe_macro_f1': 0.51, 'step': 1229}
+step 1300/4916 loss 0.8902 1232s
+step 1400/4916 loss 0.7849 1317s
+step 1500/4916 loss 0.7030 1406s
+step 1600/4916 loss 0.7352 1501s
+step 1700/4916 loss 0.7373 1612s
+step 1800/4916 loss 0.8122 1702s
+step 1900/4916 loss 0.7314 1797s
+step 2000/4916 loss 1.0993 1888s
+step 2100/4916 loss 0.6715 1986s
+step 2200/4916 loss 0.6958 2077s
+step 2300/4916 loss 0.7914 2183s
+step 2400/4916 loss 0.7657 2279s
+VAL {'auc_all': 0.9271, 'auc_tfln': 0.9337, 'auc_reddit': 0.927, 'vibe_macro_f1': 0.6055, 'step': 2458}
+step 2500/4916 loss 0.5740 2415s
+step 2600/4916 loss 0.6153 2504s
+step 2700/4916 loss 0.4554 2592s
+step 2800/4916 loss 0.4782 2681s
+step 2900/4916 loss 0.7558 2779s
+step 3000/4916 loss 0.4749 2883s
+step 3100/4916 loss 0.5431 2977s
+step 3200/4916 loss 1.0580 3069s
+step 3300/4916 loss 0.7759 3163s
+step 3400/4916 loss 0.7049 3267s
+step 3500/4916 loss 0.6689 3366s
+step 3600/4916 loss 1.2015 3464s
+VAL {'auc_all': 0.9303, 'auc_tfln': 0.9317, 'auc_reddit': 0.9306, 'vibe_macro_f1': 0.6318, 'step': 3687}
+step 3700/4916 loss 0.6753 3586s
+step 3800/4916 loss 0.5504 3699s
+step 3900/4916 loss 0.5917 3792s
+step 4000/4916 loss 0.6913 3903s
+step 4100/4916 loss 0.5628 4004s
+step 4200/4916 loss 0.9799 4100s
+step 4300/4916 loss 0.4911 4195s
+step 4400/4916 loss 0.4133 4292s
+/opt/homebrew/Cellar/python@3.14/3.14.0/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:297: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-45059-eaqk73s8'}
+  warnings.warn(

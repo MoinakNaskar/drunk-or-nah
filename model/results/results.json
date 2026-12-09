@@ -1,0 +1,65 @@
+{
+ "n_test": 16035,
+ "n_pos": 3207,
+ "shipped_auc_tfln_ci95": [
+  0.903,
+  0.942
+ ],
+ "shipped_scores_test": {
+  "pos_median": 0.9396408796310425,
+  "neg_median": 0.01799887791275978,
+  "neg_pct": {
+   "50": 0.01799887791275978,
+   "75": 0.15799057483673096,
+   "90": 0.6734104752540588,
+   "95": 0.8775962591171265
+  },
+  "pos_pct": {
+   "25": 0.6820900440216064,
+   "50": 0.9396408796310425,
+   "75": 0.9859887361526489
+  }
+ },
+ "drunk": {
+  "Keyword rule (mentions alcohol)": {
+   "sees_alcohol_words": true,
+   "tfln": 0.921,
+   "reddit": 0.82
+  },
+  "TF-IDF + LR": {
+   "sees_alcohol_words": true,
+   "tfln": 0.975,
+   "reddit": 0.937
+  },
+  "TF-IDF + LR, alcohol words removed": {
+   "sees_alcohol_words": false,
+   "tfln": 0.809,
+   "reddit": 0.833
+  },
+  "**MiniLM, alcohol words removed (shipped)**": {
+   "sees_alcohol_words": false,
+   "tfln": 0.922,
+   "reddit": 0.924
+  }
+ },
+ "typo_shift_on_sober_texts": 0.0682,
+ "vibes": {
+  "sad": 0.569,
+  "salty": 0.589,
+  "clingy": 0.667,
+  "hype": 0.819,
+  "confused": 0.584,
+  "nervous": 0.432,
+  "chill": 0.698,
+  "macro_f1": 0.622
+ },
+ "vibe_thresholds": {
+  "sad": 0.3,
+  "salty": 0.4,
+  "clingy": 0.45,
+  "hype": 0.45,
+  "confused": 0.2,
+  "nervous": 0.25,
+  "chill": 0.35
+ }
+}

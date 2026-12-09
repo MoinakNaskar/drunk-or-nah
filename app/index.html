@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Drunk or Nah? 🍻</title>
+<meta name="description" content="Paste the text you're about to send. A tiny AI tells you if it reads drunk. Runs in your browser, nothing leaves your phone.">
+<meta property="og:title" content="Drunk or Nah? 🍻 Is your text drunk?">
+<meta property="og:description" content="Paste the text you're about to send. An AI checks if it reads drunk, then roasts you. Can you beat it at spotting drunk texts?">
+<meta name="theme-color" content="#0d0a1a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍻</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<div class="bg-blobs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<main class="phone">
+  <header class="top">
+    <div class="logo">Drunk <em>or</em> Nah? <span class="wobble">🍻</span></div>
+    <nav class="tabs" role="tablist">
+      <button class="tab on" data-tab="check" role="tab" aria-selected="true">Check my text</button>
+      <button class="tab" data-tab="game" role="tab" aria-selected="false">Beat the AI</button>
+    </nav>
+  </header>
+
+  <!-- ============ CHECK ============ -->
+  <section id="check" class="pane on">
+    <div class="compose">
+      <div class="to">To: <input id="to" value="my ex 💔" maxlength="24" aria-label="Who is it to"></div>
+      <textarea id="msg" rows="4" maxlength="600" placeholder="type the text you're about to send…"></textarea>
+      <div class="examples">
+        <span>try:</span>
+        <button class="ex dice" id="dice">🎲 a real drunk text</button>
+        <button class="ex">u up? i just think we never rly got closure</button>
+        <button class="ex">Running 10 min late, grab us a table pls</button>
+        <button class="ex">I LOVE YOU GUYS SO MUCH like actually ur my family 😭😭</button>
+      </div>
+      <label class="slider">
+        <span>Drunkify 🥴</span>
+        <input id="drunkify" type="range" min="0" max="100" value="0">
+        <b id="drunkifyVal">0%</b>
+      </label>
+      <button id="go" class="big" disabled>Loading the bartender…</button>
+    </div>
+
+    <div id="result" class="result hidden" aria-live="polite">
+      <div class="meter">
+        <svg viewBox="0 0 120 170" class="glass" aria-hidden="true">
+          <defs>
+            <clipPath id="cup"><path d="M18 20 L102 20 L94 160 Q60 168 26 160 Z"/></clipPath>
+            <linearGradient id="beer" x1="0" x2="0" y1="0" y2="1">
+              <stop offset="0" stop-color="#ffd84d"/><stop offset="1" stop-color="#f59e0b"/>
+            </linearGradient>
+          </defs>
+          <g clip-path="url(#cup)">
+            <rect id="beerRect" x="0" y="170" width="120" height="170" fill="url(#beer)"/>
+            <rect id="foam" x="0" y="160" width="120" height="14" rx="7" fill="#fff8e1"/>
+            <g id="bubbles"></g>
+          </g>
+          <path d="M18 20 L102 20 L94 160 Q60 168 26 160 Z" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
+          <path d="M102 50 q22 4 20 34 q-2 28 -24 30" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="5"/>
+        </svg>
+        <div class="bac">
+          <div class="bacnum"><span id="bac">0.00</span><small>BAC*</small></div>
+          <div class="tier"><span id="tierEmoji">🧊</span> <span id="tierName">Stone-cold sober</span></div>
+          <p id="roast" class="roast"></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>What gave you away</h3>
+        <p id="hl" class="hl"></p>
+        <p class="hint">🔴 made it sound drunker · 🔵 sober-ish</p>
+      </div>
+
+      <div class="card">
+        <h3>The breakdown</h3>
+        <div class="row"><span>🤖 Drunk vibes <small>(the AI)</small></span><div class="bar"><i id="bAi"></i></div><b id="vAi"></b></div>
+        <div class="row"><span>👍 Thumb chaos <small>(typos, caps, sooo)</small></span><div class="bar"><i id="bThumb"></i></div><b id="vThumb"></b></div>
+        <div class="row"><span>💔 Regret risk <small>(your vibes × who it's to)</small></span><div class="bar"><i id="bRegret"></i></div><b id="vRegret"></b></div>
+        <div class="row"><span>🗣️ Self-snitching <small>(you said the word)</small></span><div class="bar"><i id="bSnitch"></i></div><b id="vSnitch"></b></div>
+      </div>
+
+      <div class="card">
+        <h3>Vibe check</h3>
+        <div id="vibes"></div>
+      </div>
+
+      <div class="actions">
+        <button id="share" class="big alt">Make a story card 📸</button>
+        <button id="again" class="ghost">Try another</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ GAME ============ -->
+  <section id="game" class="pane">
+    <div class="gamehead">
+      <p>Two real texts. One was sent drunk. Tap it. <br><small>(We 🤐'd the booze words so it's not too easy.)</small></p>
+      <div class="score"><span>You <b id="sYou">0</b></span><span class="vs">vs</span><span>🤖 <b id="sAi">0</b></span></div>
+      <div class="round">Round <b id="rnd">1</b>/10</div>
+    </div>
+    <div id="pair" class="pair"></div>
+    <p id="gameMsg" class="gamemsg"></p>
+    <button id="next" class="big hidden">Next round →</button>
+    <button id="shareScore" class="big alt hidden" style="margin-top:12px">Dare my friends 📸</button>
+  </section>
+
+  <footer class="foot">
+    *Not a real BAC. A small AI trained on real texts, running entirely in your browser. Nothing you type leaves your device.
+    Don't drink and drive, and maybe don't drink and text. <a href="https://github.com/MoinakNaskar/drunk-or-nah">How it works</a>
+  </footer>
+</main>
+
+<div id="toast" class="toast"></div>
+<canvas id="cardCanvas" width="1080" height="1920" hidden></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort.min.js"></script>
+<script type="module" src="app.js?v=3"></script>
+</body>
+</html>

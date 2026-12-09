@@ -1,0 +1,40 @@
+{
+ "vibes": [
+  "sad",
+  "salty",
+  "clingy",
+  "hype",
+  "confused",
+  "nervous",
+  "chill"
+ ],
+ "goemotions_to_vibe": {
+  "sadness": "sad",
+  "grief": "sad",
+  "disappointment": "sad",
+  "remorse": "sad",
+  "anger": "salty",
+  "annoyance": "salty",
+  "disapproval": "salty",
+  "disgust": "salty",
+  "love": "clingy",
+  "caring": "clingy",
+  "desire": "clingy",
+  "joy": "hype",
+  "excitement": "hype",
+  "amusement": "hype",
+  "gratitude": "hype",
+  "optimism": "hype",
+  "pride": "hype",
+  "admiration": "hype",
+  "relief": "hype",
+  "confusion": "confused",
+  "curiosity": "confused",
+  "surprise": "confused",
+  "realization": "confused",
+  "fear": "nervous",
+  "nervousness": "nervous",
+  "embarrassment": "nervous",
+  "neutral": "chill"
+ }
+}

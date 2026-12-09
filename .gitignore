@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+model/data_src/raw/
+model/data/*.jsonl
+model/runs/*/model.pt
+.DS_Store
+hf/
+model/runs/*.log

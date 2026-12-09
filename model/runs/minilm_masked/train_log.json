@@ -1,0 +1,31 @@
+{
+ "base": "sentence-transformers/all-MiniLM-L6-v2",
+ "planned_steps": 4916,
+ "batch": "64 drunk + 64 vibe texts",
+ "lr": 5e-05,
+ "max_len": 96,
+ "note": "Run stopped at step ~4400 when the Mac session ended. The checkpoint used is the best validation checkpoint, step 3687 (~1.5 epochs).",
+ "val_log": [
+  {
+   "auc_all": 0.9224,
+   "auc_tfln": 0.926,
+   "auc_reddit": 0.9225,
+   "vibe_macro_f1": 0.51,
+   "step": 1229
+  },
+  {
+   "auc_all": 0.9271,
+   "auc_tfln": 0.9337,
+   "auc_reddit": 0.927,
+   "vibe_macro_f1": 0.6055,
+   "step": 2458
+  },
+  {
+   "auc_all": 0.9303,
+   "auc_tfln": 0.9317,
+   "auc_reddit": 0.9306,
+   "vibe_macro_f1": 0.6318,
+   "step": 3687
+  }
+ ]
+}

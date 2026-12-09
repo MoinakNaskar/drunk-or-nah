@@ -1,0 +1,37 @@
+{
+ "vibes": [
+  "sad",
+  "salty",
+  "clingy",
+  "hype",
+  "confused",
+  "nervous",
+  "chill"
+ ],
+ "max_len": 96,
+ "vibe_thresholds": {
+  "sad": 0.3,
+  "salty": 0.4,
+  "clingy": 0.45,
+  "hype": 0.45,
+  "confused": 0.2,
+  "nervous": 0.25,
+  "chill": 0.35
+ },
+ "drunk_scores": {
+  "pos_median": 0.9396408796310425,
+  "neg_median": 0.01799887791275978,
+  "neg_pct": {
+   "50": 0.01799887791275978,
+   "75": 0.15799057483673096,
+   "90": 0.6734104752540588,
+   "95": 0.8775962591171265
+  },
+  "pos_pct": {
+   "25": 0.6820900440216064,
+   "50": 0.9396408796310425,
+   "75": 0.9859887361526489
+  }
+ },
+ "booze_regex": "\\b(drunk\\w*|drank|drink\\w*|beers?|wines?|vodka|tequila|whiske?y|rum|shots?|booze\\w*|alcohol\\w*|hammered|wasted|tipsy|sober\\w*|hangover\\w*|hung ?over|liquor|sloshed|buzzed|plastered|intoxicated|margaritas?|jager\\w*|keg\\w*|pints?|bourbon|gin|cocktails?|bartender\\w*|bars?|brew\\w*|ipa|blackout|blacked out|boozy|wino|smashed|lit|turnt|crunk|bac|sobri\\w*|inebriat\\w*|binge\\w*|liquors|alcoholics?|tequilas|vodkas|hangovers|bartend\\w*|pregame\\w*|pre-game\\w*|shotgun\\w*|wasted|ethanol|bevvies|bevs?)\\b"
+}
